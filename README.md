@@ -169,6 +169,14 @@ link.
   Store release is in progress (Play Console account created, currently
   pending identity verification).
 
+## Supporting the project
+
+Ultra Keyboard is free and will stay free. If you'd like to support its development:
+
+- **By card on [Ko-fi](https://ko-fi.com/ultracreativesuite)** — no account needed: type an amount, press *Donate* and pay with a Visa or Mastercard (credit or debit) or PayPal. The easiest way from abroad.
+- **[GitHub Sponsors](https://github.com/sponsors/demirajvazi10-max)** — monthly or one-time, paid with an ordinary payment card (no PayPal needed); needs a free GitHub account.
+- **Bank transfer from Serbia** — recipient Demir Ajvazi, account `265-0000006185877-28`, Raiffeisen banka, purpose *Donacija za Ultra programe*. Meant for domestic transfers; from abroad, Ko-fi costs far less in fees.
+
 ## Author
 
 Demir Ajvazi — part of the [Ultra suite](https://github.com/demirajvazi10-max) of accessible software.
